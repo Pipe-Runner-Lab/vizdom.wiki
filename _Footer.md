@@ -1,1 +1,1 @@
-https://www.worldometers.info/coronavirus/country/norway/
+* https://www.worldometers.info/coronavirus/country/norway/
