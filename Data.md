@@ -1,1 +1,2 @@
 - https://www.covid19data.no/data.html
+- https://www.worldometers.info/coronavirus/country/norway/
