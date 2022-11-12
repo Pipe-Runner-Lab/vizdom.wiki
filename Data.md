@@ -16,3 +16,6 @@ Note: We want to link each of these data points by date, so date will be our pri
 - https://github.com/CSSEGISandData/COVID-19
 - https://developer.entur.org/mobility-trends-covid-19
 - https://github.com/thohan88/covid19-nor-data
+
+# Tweets and Additional data
+- https://covid-19-apis.postman.com/
