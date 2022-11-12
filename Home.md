@@ -6,7 +6,7 @@ https://github.com/owid/covid-19-data
 
 # Expected Questions
 * Who is the target user and what is the context it is used for?
-###Target user
+### Target user
 1. - Citizens
 2. - Politicians/Decision Makers
 3. - Scientists
