@@ -6,21 +6,21 @@ https://github.com/owid/covid-19-data
 
 # Expected Questions
 * Who is the target user and what is the context it is used for?
-**Target user**
+## Target user
 1. - Citizens
 2. - Politicians/Decision Makers
 3. - Scientists
-Context to use the platform:
+## Context to use the platform:
 1. Propogation to reduce further Spread
 2. lesson learn for future popular pendemic
 
 * Apply different interactive visualization methods to describe the evolution of COVID-19. Make sure the users can compare spatial-temporal features.
 
-1. For the first purpose of propagating, show the citizens 
+## 1. For the first purpose of propagating, show the citizens 
 (1) what has been done that reduces significantly the spread, 
 (2) comparing to the trend (by predicting) that if not.
 
-2. For the second purpose of future protection, show the scientist/politicians that 
+## 2. For the second purpose of future protection, show the scientist/politicians that 
 (1) what has created great loss,  
 (2) comparing to the trend (by predicting) that if what would have been done.
 
