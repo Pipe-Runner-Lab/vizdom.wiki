@@ -7,49 +7,49 @@ https://github.com/owid/covid-19-data
 # Expected Questions
 * Who is the target user and what is the context it is used for?
 **Target user**
-- Citizens
-- Politicians/Decision Makers
-- Scientists
+1. - Citizens
+2. - Politicians/Decision Makers
+3. - Scientists
 Context to use the platform:
-- Propogation to reduce further Spread
-- lesson learn for future popular pendemic
+1. Propogation to reduce further Spread
+2. lesson learn for future popular pendemic
 
 * Apply different interactive visualization methods to describe the evolution of COVID-19. Make sure the users can compare spatial-temporal features.
 
-- For the first purpose of propagating, show the citizens 
+1. For the first purpose of propagating, show the citizens 
 (1) what has been done that reduces significantly the spread, 
 (2) comparing to the trend (by predicting) that if not.
 
-- For the second purpose of future protection, show the scientist/politicians that 
+2. For the second purpose of future protection, show the scientist/politicians that 
 (1) what has created great loss,  
 (2) comparing to the trend (by predicting) that if what would have been done.
 
 
 * Analyze potential correlations between confirmed cases (death cases) and possible analytical factors. (Based on your own question, for example, do smokers have a higher risk to die, do handwashing or life expectancy have an impact toward COVID-19?)
-- Just Data plotting
-- A milestone map of evolutions
+1 Just Data plotting
+2 A milestone map of evolutions`br`
 ![image](https://user-images.githubusercontent.com/54618619/201482024-9b43db64-0558-4008-a10b-9adaadfb3c10.png)
 
 
 * What is your prediction for COVID-19 evolution in the next 3 months (can be trend, sequence or on your own choice)? How do you evaluate your results? Use different prediction methods and compare your predictions.
-- Data processing and visualization
+1. Data processing and visualization
 
 * Can you find other factors which could affect COVID-19? For example, temperature, weather, even stock prices, or social media emotions? Find new datasets to prove your points.
-- TBD
+1. TBD
 
 * Users should be able to do exploratory analysis with the visualization to answer the final question: How to fight COVID-19?
-- Visualizing specific historic dataset/pairs
-- Importing new datasets (Open interfaces)
-- Making comparisons
-- Get predictions
-- ...
+1. - Visualizing specific historic dataset/pairs
+2. - Importing new datasets (Open interfaces)
+3. - Making comparisons
+4. - Get predictions
+5. - ...
 
 # Deadline
 7th Dec
 
 # Deliverables
-- The visualization tool - either as a set of files with instructions on how to run it, or a URL to a website where the tool is available for trial.
-- A 5-minute intro video of the tool, explaining the main functions, and reflection questions.
+1. The visualization tool - either as a set of files with instructions on how to run it, or a URL to a website where the tool is available for trial.
+2. A 5-minute intro video of the tool, explaining the main functions, and reflection questions.
 
 # Features we must cover
 1. Filter the data according to the different combinations of attributes. It can be based on your own choice, for example, to show only countries where the median age of the population is over 40 years and GDP per capita is less than 5000.
