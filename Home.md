@@ -6,11 +6,43 @@ https://github.com/owid/covid-19-data
 
 # Expected Questions
 * Who is the target user and what is the context it is used for?
+**Target user**
+- Citizens
+- Politicians/Decision Makers
+- Scientists
+Context to use the platform:
+- Propogation to reduce further Spread
+- lesson learn for future popular pendemic
+
 * Apply different interactive visualization methods to describe the evolution of COVID-19. Make sure the users can compare spatial-temporal features.
+
+- For the first purpose of propagating, show the citizens 
+(1) what has been done that reduces significantly the spread, 
+(2) comparing to the trend (by predicting) that if not.
+
+- For the second purpose of future protection, show the scientist/politicians that 
+(1) what has created great loss,  
+(2) comparing to the trend (by predicting) that if what would have been done.
+
+
 * Analyze potential correlations between confirmed cases (death cases) and possible analytical factors. (Based on your own question, for example, do smokers have a higher risk to die, do handwashing or life expectancy have an impact toward COVID-19?)
+- Just Data plotting
+- A milestone map of evolutions
+![image](https://user-images.githubusercontent.com/54618619/201482024-9b43db64-0558-4008-a10b-9adaadfb3c10.png)
+
+
 * What is your prediction for COVID-19 evolution in the next 3 months (can be trend, sequence or on your own choice)? How do you evaluate your results? Use different prediction methods and compare your predictions.
+- Data processing and visualization
+
 * Can you find other factors which could affect COVID-19? For example, temperature, weather, even stock prices, or social media emotions? Find new datasets to prove your points.
+- TBD
+
 * Users should be able to do exploratory analysis with the visualization to answer the final question: How to fight COVID-19?
+- Visualizing specific historic dataset/pairs
+- Importing new datasets (Open interfaces)
+- Making comparisons
+- Get predictions
+- ...
 
 # Deadline
 7th Dec
@@ -32,10 +64,20 @@ lot of theory in the course, this is the place where you connect the theory to p
 You don't have to re-cite long chapters. Assume the teacher (and evaluators) knowsthe theory.
 You should show how you considered the theory during your design and implementation
 process.
+- 
+
 2. Describe some hypotheses and findings that one can see using your tool. Here you should not
 go deep into machine learning, statistics etc. You should rather show how your tool is useful
 to get insight.
+- Open API?
+- Prediction?
+- Open platform for 2nd development?
+
 3. The assumptions you made about the unclear attributes in the data  
+- Data discontinuity
+- Data available are reliable
+- Noise threshold
+- ...
   
 Non-Graded part  
   
