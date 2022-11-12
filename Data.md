@@ -13,6 +13,6 @@ Note: We want to link each of these data points by date, so date will be our pri
 # Potential Resources
 - https://www.covid19data.no/data.html
 - https://www.worldometers.info/coronavirus/country/norway/
-* https://github.com/CSSEGISandData/COVID-19
-* https://developer.entur.org/mobility-trends-covid-19
-* https://github.com/thohan88/covid19-nor-data
+- https://github.com/CSSEGISandData/COVID-19
+- https://developer.entur.org/mobility-trends-covid-19
+- https://github.com/thohan88/covid19-nor-data
