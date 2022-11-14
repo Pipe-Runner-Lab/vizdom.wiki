@@ -2,3 +2,6 @@
 - https://laymanclass.com/how-to-structure-flask-application-for-larger-projects/ | Flask code structure
 - https://flask.palletsprojects.com/en/2.2.x/deploying/ | Flask prod deployment
 - https://stackoverflow.com/questions/59836406/nodejs-run-python-script-in-conda-environment | Running python script in a conda env without activating it
+
+# SQLite
+- https://www.sqlitetutorial.net/sqlite-date/ | Date Time
