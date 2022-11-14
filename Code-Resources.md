@@ -5,3 +5,4 @@
 
 # SQLite
 - https://www.sqlitetutorial.net/sqlite-date/ | Date Time
+- https://datatofish.com/pandas-dataframe-to-sql/ | Dataframe to SQLite3
