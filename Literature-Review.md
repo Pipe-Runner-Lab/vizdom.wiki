@@ -17,4 +17,9 @@
 [National-Strategy-for-the-COVID-19-Response-and-Pandemic-Preparedness.pdf](https://github.com/Pipe-Runner-Lab/vizdom/files/9995795/National-Strategy-for-the-COVID-19-Response-and-Pandemic-Preparedness.pdf)
 
 
+# covid-forecasts
 
+https://projects.fivethirtyeight.com/covid-forecasts/
+
+Why It’s So Freaking Hard To Make A Good COVID-19 Model 
+https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/
