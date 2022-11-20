@@ -25,3 +25,11 @@ Why It’s So Freaking Hard To Make A Good COVID-19 Model
 https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/
 
 https://viz.covid19forecasthub.org/
+
+Osthus, Dave, Kyle S. Hickmann, Petruţa C. Caragea, Dave Higdon, and Sara Y. Del Valle. 2017. “Forecasting Seasonal Influenza with a State-Space SIR Model.” The Annals of Applied Statistics 11(1):202.
+
+Wu, Joseph T., Kathy Leung, and Gabriel M. Leung. 2020. “Nowcasting and Forecasting the Potential Domestic and International Spread of the 2019-NCoV Outbreak Originating in Wuhan, China: A Modelling Study.” The Lancet 395(10225):689–97.
+
+Modified SEIR and AI Prediction of the Epidemics Trend of COVID-19 in China under Public Health Interventions.” Journal of Thoracic Disease; Publish Ahead of Print.
+
+Hellewell, J., Abbott, S., Gimma, A., Bosse, N. I., Jarvis, C. I., Russell, T. W., Munday, J. D., Kucharski, A. J., Edmunds, W. J., & Sun, F. (2020). Feasibility of controlling [COVID-19](https://www.zhihu.com/search?q=COVID-19&search_source=Entity&hybrid_search_source=Entity&hybrid_search_extra=%7B%22sourceType%22%3A%22answer%22%2C%22sourceId%22%3A1118343429%7D) outbreaks by isolation of cases and contacts. The Lancet Global Health.
