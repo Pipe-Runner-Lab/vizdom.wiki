@@ -65,4 +65,4 @@ And by clicking on the button 'Run Prediction Model', the result will be shown.
 1) Datasource: https://ourworldindata.org/coronavirus
 2) Toolchain: Python(3.10.x), Dash
 3) Server adress: http://10.24.92.68
-4) For more info, please contact: aakashsm@stud.ntnu.no
+4) For more info, please contact: xiangmis@stud.ntnu.no
