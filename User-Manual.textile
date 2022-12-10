@@ -61,4 +61,8 @@ More features can be selected to the understanding of the user is available:
 And by clicking on the button 'Run Prediction Model', the result will be shown.
 <img width="1013" alt="image" src="https://user-images.githubusercontent.com/54618619/206869566-0bc0fc37-baa2-473e-9446-6a1a68cbb089.png">
 
-
+4. Appendix
+1) Datasource: https://ourworldindata.org/coronavirus
+2) Toolchain: Python(3.10.x), Dash
+3) Server adress: http://10.24.92.68
+4) For more info, please contact: aakashsm@stud.ntnu.no
