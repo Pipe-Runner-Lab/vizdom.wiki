@@ -1,0 +1,39 @@
+User Manual
+1. Introductions
+This is a demo project focusing on Covid19 virus for the program 'Data Processing and Visualization' based on dashboard environment.
+The purpose of this project is to perform data exploration, filtering, pre-processing, visualization, basic analysis and prediction, to finally answer the question 'how to fight coronavirus' on a data base.
+
+2. HMI Layouts
+This dashboard project includes 3 pages, which can be selected on the right-top zone
+- Page 'Explore': to visualize data.
+- Page 'Analyse': to perform analysis.  
+- Page 'Predict': to forcast future status of the virus.
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/54618619/206867037-eb99abc1-4dfa-4252-af28-941215787712.png">
+
+3. Functions
+The with specific functions:
+1) To visualize and compare spatial-temporal features of covid on Page 'Explore'
+Select countries:
+<img width="252" alt="image" src="https://user-images.githubusercontent.com/54618619/206867225-fe056ecf-a4f3-40cc-813f-1b3b942604a0.png">
+
+Select the features to show:
+<img width="254" alt="image" src="https://user-images.githubusercontent.com/54618619/206867151-c2182870-8b8a-4f25-b1c9-dbb33e6bfdc6.png">
+
+Select the aggregation method:
+<img width="254" alt="image" src="https://user-images.githubusercontent.com/54618619/206867269-a0f94b91-735d-4c5d-b8e1-a4512974c1bd.png">
+
+For this dropdown, more choice are available:
+
+- filter by continents
+<img width="255" alt="image" src="https://user-images.githubusercontent.com/54618619/206868197-75bcb7e3-e85d-431b-9583-aeac82d96e78.png">
+
+- filter by other data groups, such as Income, education level, HDI, etc
+<img width="256" alt="image" src="https://user-images.githubusercontent.com/54618619/206868242-d3611ceb-7047-45b0-9a94-7af1ccb45580.png">
+
+The data are visualized with three connected graphs: selected countries (spatial), the data-time(temporal) graph, and a data-selection window using to screen the scope of spatial-temporal to be visualized.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/54618619/206868544-4ed51140-4fb8-46bd-8d5e-2e6e354f6e60.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/54618619/206868569-6527ae29-a11c-4af9-b7ee-bb1f4cebc26f.png">
+<img width="1006" alt="image" src="https://user-images.githubusercontent.com/54618619/206868587-02c23c8d-8510-4f68-b54a-ed19fe2578bd.png">
+
+
+2) Analyze potential correlations between confirmed cases (death cases) and possibleanalytical factors.
