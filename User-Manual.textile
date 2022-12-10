@@ -11,7 +11,7 @@ This dashboard project includes 3 pages, which can be selected on the right-top 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/54618619/206867037-eb99abc1-4dfa-4252-af28-941215787712.png">
 
 3. Functions
-The with specific functions:
+The specific functions provided by each page of dashboard are explained as follows:
 1) To visualize and compare spatial-temporal features of covid on Page 'Explore'
 Select countries:
 <img width="252" alt="image" src="https://user-images.githubusercontent.com/54618619/206867225-fe056ecf-a4f3-40cc-813f-1b3b942604a0.png">
@@ -32,8 +32,33 @@ For this dropdown, more choice are available:
 
 The data are visualized with three connected graphs: selected countries (spatial), the data-time(temporal) graph, and a data-selection window using to screen the scope of spatial-temporal to be visualized.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/54618619/206868544-4ed51140-4fb8-46bd-8d5e-2e6e354f6e60.png">
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/54618619/206868569-6527ae29-a11c-4af9-b7ee-bb1f4cebc26f.png">
-<img width="1006" alt="image" src="https://user-images.githubusercontent.com/54618619/206868587-02c23c8d-8510-4f68-b54a-ed19fe2578bd.png">
+<img width="499" alt="image" src="https://user-images.githubusercontent.com/54618619/206868647-eb736ddd-40cb-439e-b148-e33f6c41730f.png"><img width="1006" alt="image" src="https://user-images.githubusercontent.com/54618619/206868587-02c23c8d-8510-4f68-b54a-ed19fe2578bd.png">
 
 
-2) Analyze potential correlations between confirmed cases (death cases) and possibleanalytical factors.
+2) To analyze potential correlations between confirmed cases (death cases) and possibleanalytical factors on Page 'Analyse'
+Select the targe attributes to be investigated such as New Cases, and the focused factors that might be related to it, such as: Mask Usage and Median Age
+<img width="258" alt="image" src="https://user-images.githubusercontent.com/54618619/206868819-75a0f573-6c60-4650-89b6-df528a4727ad.png">
+
+The coefficients of relevance between the target attributes and all other factors are calculated with a lasso method.
+<img width="353" alt="image" src="https://user-images.githubusercontent.com/54618619/206869118-9cac13b8-7e76-406b-bc24-b20da709eaff.png">
+
+The data is presented with each sample in the following graph:
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/54618619/206869342-d4e97b83-9dab-4c88-a834-3f8b2533cce4.png">
+
+And the feature-to-feather relationship is plotted in the following graph, in which a bubble plot will present the info of the second features that might need to be investigated.
+<img width="650" alt="image" src="https://user-images.githubusercontent.com/54618619/206868981-1e264cd9-e660-49fc-aba1-54dbc9e20445.png">
+
+Also a button to shift the two graph (samples-plot and relationship-plot), in case a more clear view is expected.
+<img width="75" alt="image" src="https://user-images.githubusercontent.com/54618619/206869384-9dc2f7b8-e845-43b5-b1f0-84e16a25cc7b.png">
+
+3) To predicte for COVID-19 evolution in the next 3 months on Page 'Predict'
+Select the target country, the target feature to be predicted, and the relevant features that might make contribute to it(Which can be deduced from the page 'Analyse')
+<img width="253" alt="image" src="https://user-images.githubusercontent.com/54618619/206869519-6e620263-ac56-4862-b6bd-fc1f4ddf6e00.png">
+
+More features can be selected to the understanding of the user is available:
+<img width="249" alt="image" src="https://user-images.githubusercontent.com/54618619/206869589-b6531e19-fd00-4a76-a5f2-b526af12b937.png">
+
+And by clicking on the button 'Run Prediction Model', the result will be shown.
+<img width="1013" alt="image" src="https://user-images.githubusercontent.com/54618619/206869566-0bc0fc37-baa2-473e-9446-6a1a68cbb089.png">
+
+
